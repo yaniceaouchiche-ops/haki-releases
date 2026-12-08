@@ -3,6 +3,15 @@
   <channel>
     <title>Haki</title>
     <item>
+      <title>Haki 0.4.10</title>
+      <pubDate>Tue, 08 Dec 2026 16:08:00 GMT</pubDate>
+      <sparkle:version>0.4.10</sparkle:version>
+      <sparkle:shortVersionString>0.4.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Une réunion marquée « Clé refusée » se rédige toute seule dès que vous enregistrez ou vérifiez une nouvelle clé d&#x27;IA, ou au prochain lancement. La page propose aussi « Rédiger le compte rendu ».</p>]]></description>
+      <enclosure url="https://github.com/yaniceaouchiche-ops/haki-releases/releases/download/v0.4.10/Haki-0.4.10.zip" type="application/octet-stream" sparkle:edSignature="N8S7BWy2Ys7hAf0eLVhmcgW+YTF3ujKNaccleeq5/m6fkFX0Y4PjeDOhViN4m/JT2b+62sfT1rAOjyY4Ly6uBg==" length="18863177" />
+    </item>
+    <item>
       <title>Haki 0.4.9</title>
       <pubDate>Tue, 24 Nov 2026 14:17:59 GMT</pubDate>
       <sparkle:version>0.4.9</sparkle:version>
